@@ -1,0 +1,48 @@
+/* Streetwear example styles */
+:root{--bg:#0b0b0b;--txt:#fff;--muted:#cfcfcf;--accent:#ff3b30}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Poppins,system-ui}
+.wrap{max-width:1100px;margin:0 auto;padding:24px}
+.sw-header{padding:18px 0;border-bottom:1px solid rgba(255,255,255,0.06)}
+.logo{font-family:Anton,system-ui;font-size:22px;text-decoration:none;color:var(--txt)}
+.sw-header nav{float:right}
+.sw-header nav a{margin-left:14px;color:var(--muted);text-decoration:none}
+
+.hero{padding:60px 0;text-align:center}
+.big{font-size:48px;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.tile{display:block;position:relative;background:#111;padding:0;border-radius:8px;text-decoration:none;color:inherit}
+.tile img{width:100%;height:280px;object-fit:cover;border-radius:8px}
+.tile .badge{position:absolute;left:12px;top:12px;background:var(--accent);padding:6px 8px;border-radius:6px;font-weight:600}
+.tile .title{display:block;padding:12px;font-weight:700}
+
+/* Variant: Drop List */
+.sw-drop .drop-list{list-style:none;padding:0;margin:0}
+.sw-drop .drop-list li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04)}
+.sw-drop .drop-list img{width:72px;height:72px;object-fit:cover;border-radius:6px}
+
+/* Variant: Catalog Tiles */
+.sw-catalog .catalog-tiles{display:flex;gap:12px;flex-wrap:wrap}
+.sw-catalog .ctile{width:30%;background:#111;padding:8px;border-radius:8px;text-align:center}
+.sw-catalog .ctile img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.sw-catalog .ctile span{display:block;margin-top:8px;font-weight:600}
+
+/* Variant C: Lookbook */
+.sw-lookbook .lookbook-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.sw-lookbook figure{margin:0;background:#111;padding:6px;border-radius:8px;text-align:center}
+.sw-lookbook img{width:100%;height:220px;object-fit:cover;border-radius:6px}
+.sw-lookbook figcaption{margin-top:8px;font-weight:600}
+
+/* Variant D: Promo Banner */
+.sw-promo .promo-banner{display:flex;gap:16px;align-items:center;background:#111;padding:16px;border-radius:8px}
+.sw-promo .promo-copy h3{margin:0;color:#fff}
+.sw-promo img{width:220px;border-radius:8px}
+
+/* Variant E: Collab Spotlight */
+.sw-collab .collab{display:flex;gap:12px;align-items:center;padding:12px;background:#111;border-radius:8px}
+.sw-collab img{width:180px;height:140px;object-fit:cover;border-radius:8px}
+.sw-collab .collab-copy h3{margin:0}
+
+/* Variant F: Minimal List */
+.sw-minilist .minilist{list-style:none;padding:0;margin:12px 0}
+.sw-minilist .minilist li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.04)}

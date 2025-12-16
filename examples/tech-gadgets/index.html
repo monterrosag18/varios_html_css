@@ -1,0 +1,156 @@
+<!--
+Tech Gadgets Example
+- Purpose: Clean product grid focused on tech devices and specs.
+- Fonts: 'Inter' for UI, 'Space Grotesk' for headings (modern tech look).
+- Notes: Uses product cards with quick spec list. Images are placeholders from `../../assets/`.
+- Reuse: Replace images and specs with real product data; keep the grid responsive.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tech Gadgets — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="tg-header">
+    <div class="wrap">
+      <a class="brand" href="#">GADGETRY</a>
+      <nav>
+        <a href="#">Phones</a>
+        <a href="#">Audio</a>
+        <a href="#">Wearables</a>
+        <a href="#">🛒</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Latest Tech — Curated</h1>
+      <p>Shop the newest drops and essential accessories.</p>
+    </section>
+
+    <section class="products">
+      <div class="grid">
+        <article class="card">
+          <img src="../../assets/t-shirt.png" alt="Product">
+          <h3>Smart Headphones</h3>
+          <ul class="specs">
+            <li>Active Noise Cancelling</li>
+            <li>30h Battery</li>
+          </ul>
+          <div class="price">$199</div>
+        </article>
+
+        <article class="card">
+          <img src="../../assets/vertical.png" alt="Product">
+          <h3>Compact Speaker</h3>
+          <ul class="specs">
+            <li>IPX7 Water-resistant</li>
+            <li>Bluetooth 5.2</li>
+          </ul>
+          <div class="price">$89</div>
+        </article>
+
+        <article class="card">
+          <img src="../../assets/courage.png" alt="Product">
+          <h3>Fitness Tracker</h3>
+          <ul class="specs">
+            <li>Heart Rate</li>
+            <li>Sleep Tracking</li>
+          </ul>
+          <div class="price">$59</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant A: Product comparison — two products side-by-side with specs -->
+  <hr />
+  <section class="tg-compare wrap">
+    <h2>Variant — Product Comparison</h2>
+    <div class="compare-grid">
+      <div class="cmp-card">
+        <h3>Headphones Pro</h3>
+        <ul><li>ANC</li><li>30h battery</li></ul>
+        <div class="price">$199</div>
+      </div>
+      <div class="cmp-card">
+        <h3>Headphones Lite</h3>
+        <ul><li>Passive</li><li>20h battery</li></ul>
+        <div class="price">$99</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Accessories list — simple vertical list for add-ons -->
+  <hr />
+  <section class="tg-accessories wrap">
+    <h2>Variant — Accessories</h2>
+    <ul class="acc-list">
+      <li>USB-C Cable — $9</li>
+      <li>Carrying Case — $19</li>
+      <li>Extra Ear Tips — $5</li>
+    </ul>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Deal Banner (highlight discount or bundle) -->
+  <hr />
+  <section class="tg-deal wrap">
+    <h2>Variant — Deal Banner</h2>
+    <div class="deal">
+      <div class="deal-copy">
+        <h3>Bundle: Headphones + Case — Save $30</h3>
+        <a class="btn" href="#">Get Bundle</a>
+      </div>
+      <img src="../../assets/portada.jpg" alt="bundle">
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Feature Table (comparison table for quick specs) -->
+  <hr />
+  <section class="tg-table wrap">
+    <h2>Variant — Feature Table</h2>
+    <table class="specs-table">
+      <thead><tr><th>Feature</th><th>Pro</th><th>Lite</th></tr></thead>
+      <tbody>
+        <tr><td>Battery</td><td>30h</td><td>20h</td></tr>
+        <tr><td>ANC</td><td>Yes</td><td>No</td></tr>
+        <tr><td>Price</td><td>$199</td><td>$99</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Specs Badges Grid (product grid with spec badges) -->
+  <hr />
+  <section class="tg-badges wrap">
+    <h2>Variant — Specs Badges</h2>
+    <div class="badges-grid">
+      <div class="bcard"><img src="../../assets/t-shirt.png" alt=""><div class="badge">30h</div></div>
+      <div class="bcard"><img src="../../assets/vertical.png" alt=""><div class="badge">IPX7</div></div>
+      <div class="bcard"><img src="../../assets/courage.png" alt=""><div class="badge">BT5.2</div></div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant F: Accessory Highlights (small card list) -->
+  <hr />
+  <section class="tg-highlights wrap">
+    <h2>Variant — Accessory Highlights</h2>
+    <div class="highlights">
+      <div class="hcard">USB-C Cable <span class="price">$9</span></div>
+      <div class="hcard">Carrying Case <span class="price">$19</span></div>
+      <div class="hcard">Ear Tips <span class="price">$5</span></div>
+    </div>
+  </section>
+  <footer class="wrap footer">© Gadgetry — tech example</footer>
+</body>
+</html>

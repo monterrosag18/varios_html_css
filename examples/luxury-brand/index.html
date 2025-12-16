@@ -1,0 +1,129 @@
+<!--
+Luxury Brand Example
+- Purpose: Elegant layout for luxury fashion or designer brand.
+- Font combos: Playfair Display (headings) + Montserrat (UI).
+- Visual cues: generous spacing, serif headings, subtle borders.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luxury Brand — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="lux-header">
+    <div class="wrap">
+      <a class="logo" href="#">Maison</a>
+      <nav>
+        <a href="#">Collections</a>
+        <a href="#">Haute</a>
+        <a href="#">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <h1 class="title">Autumn / Winter</h1>
+    <p class="lead">A new season of curated pieces — limited edition.</p>
+    <div class="showcase">
+      <img src="../../assets/portada.jpg" alt="Look"/>
+    </div>
+  </main>
+
+  <section class="wrap catalog">
+    <article class="lux-card">
+      <img src="../../assets/vertical.png" alt="">
+      <h3>Signature Shirt</h3>
+      <span class="price">$420</span>
+    </article>
+    <article class="lux-card">
+      <img src="../../assets/t-shirt.png" alt="">
+      <h3>Limited Tee</h3>
+      <span class="price">$120</span>
+    </article>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant A: Editorial layout — magazine style, larger imagery -->
+  <hr />
+  <section class="lux-edit container">
+    <h2>Variant — Editorial</h2>
+    <div class="editorial">
+      <div class="hero-image"><img src="../../assets/portada.jpg" alt=""></div>
+      <div class="editor-copy">
+        <h3>Featured Capsule</h3>
+        <p>Editorial description and curator notes — suitable for long-form product storytelling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Compact grid — small cards for quick scanning -->
+  <hr />
+  <section class="lux-compact container">
+    <h2>Variant — Compact Grid</h2>
+    <div class="compact-grid">
+      <article class="c-card"><img src="../../assets/vertical.png" alt=""><h4>Shirt</h4></article>
+      <article class="c-card"><img src="../../assets/t-shirt.png" alt=""><h4>Tee</h4></article>
+      <article class="c-card"><img src="../../assets/courage.png" alt=""><h4>Graphic</h4></article>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Showroom (large hero + thumbnails) -->
+  <hr />
+  <section class="lux-showroom container">
+    <h2>Variant — Showroom</h2>
+    <div class="showroom-grid">
+      <div class="main-show"><img src="../../assets/portada.jpg" alt=""></div>
+      <div class="thumbs">
+        <img src="../../assets/vertical.png" alt="">
+        <img src="../../assets/t-shirt.png" alt="">
+        <img src="../../assets/courage.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Two-column story (image + long copy) -->
+  <hr />
+  <section class="lux-story container">
+    <h2>Variant — Story</h2>
+    <div class="story">
+      <div class="story-img"><img src="../../assets/vertical.png" alt=""></div>
+      <div class="story-copy">
+        <h3>Craft & Heritage</h3>
+        <p>Long-form product storytelling to position the piece within a collection.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Price Strip (price-focused list) -->
+  <hr />
+  <section class="lux-price container">
+    <h2>Variant — Price Strip</h2>
+    <div class="price-list">
+      <div class="p-item">Signature Shirt <span class="p">$420</span></div>
+      <div class="p-item">Limited Tee <span class="p">$120</span></div>
+      <div class="p-item">Graphic Tee <span class="p">$145</span></div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant F: Minimal list (clean, single-column product list) -->
+  <hr />
+  <section class="lux-minilist container">
+    <h2>Variant — Minimal List</h2>
+    <ul class="mini-list">
+      <li>Vertical Shirt — $212</li>
+      <li>Courage Tee — $145</li>
+      <li>Loose Shorts — $80</li>
+    </ul>
+  </section>
+  <footer class="wrap footer">© Maison — Example luxury layout</footer>
+</body>
+</html>

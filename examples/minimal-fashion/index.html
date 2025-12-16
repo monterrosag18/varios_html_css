@@ -1,0 +1,138 @@
+<!--
+Minimal Fashion Example
+- Purpose: Clean, minimal e‑commerce landing for a modern fashion brand.
+- Notes: Uses a neutral palette, large whitespace, and Inter font.
+- Images: references to repository assets via `../../assets/`.
+- How to reuse: copy the HTML and `styles.css` into your project; replace image sources.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Minimal Fashion — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="mf-header">
+    <div class="container">
+      <a class="brand" href="#">MINIMAL</a>
+      <nav>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">🛒</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero container">
+    <div class="left">
+      <h1>Sophisticated Essentials</h1>
+      <p>Timeless wardrobe pieces crafted with care.</p>
+      <a class="btn" href="#">Shop Collection</a>
+    </div>
+    <div class="right">
+      <img src="../../assets/portada.jpg" alt="Hero"/>
+    </div>
+  </main>
+
+  <section class="products container">
+    <h2>Highlights</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="../../assets/t-shirt.png" alt="T-shirt">
+        <h3>Classic Tee</h3>
+        <p class="price">$65</p>
+      </article>
+
+      <article class="card">
+        <img src="../../assets/vertical.png" alt="Shirt">
+        <h3>Formal Shirt</h3>
+        <p class="price">$120</p>
+      </article>
+
+      <article class="card">
+        <img src="../../assets/courage.png" alt="Graphic">
+        <h3>Graphic Tee</h3>
+        <p class="price">$45</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant A: Minimal - Dark (alternate visual, different palette) -->
+  <!-- Copy this block to reuse the same structure but change fonts/colors -->
+  <hr />
+  <section class="mf-variant-dark container">
+    <h2>Variant — Minimal (Dark)</h2>
+    <div class="grid">
+      <article class="card dark">
+        <img src="../../assets/t-shirt.png" alt="T-shirt">
+        <h3>Classic Tee — Dark</h3>
+        <p class="price">$65</p>
+      </article>
+
+      <article class="card dark">
+        <img src="../../assets/vertical.png" alt="Shirt">
+        <h3>Formal Shirt — Dark</h3>
+        <p class="price">$120</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Minimal — Mosaic grid (different layout, denser) -->
+  <hr />
+  <section class="mf-variant-grid container">
+    <h2>Variant — Minimal (Mosaic)</h2>
+    <div class="mosaic">
+      <div class="m-item"><img src="../../assets/courage.png" alt=""></div>
+      <div class="m-item large"><img src="../../assets/Checkered.png" alt=""></div>
+      <div class="m-item"><img src="../../assets/Skinny.png" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Minimal — List view (compact vertical list for mobile-first) -->
+  <hr />
+  <section class="mf-variant-list container">
+    <h2>Variant — Minimal (List)</h2>
+    <ul class="list-view">
+      <li><img src="../../assets/t-shirt.png" alt=""> Classic Tee <span class="price">$65</span></li>
+      <li><img src="../../assets/vertical.png" alt=""> Formal Shirt <span class="price">$120</span></li>
+      <li><img src="../../assets/courage.png" alt=""> Graphic Tee <span class="price">$45</span></li>
+    </ul>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Minimal — Split (product left, info right) -->
+  <hr />
+  <section class="mf-variant-split container">
+    <h2>Variant — Minimal (Split)</h2>
+    <div class="split">
+      <div class="split-media"><img src="../../assets/portada.jpg" alt=""></div>
+      <div class="split-info">
+        <h3>Featured Product</h3>
+        <p>Short description and CTA.</p>
+        <a class="btn" href="#">Add to cart</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Minimal — Gallery (tight masonry gallery) -->
+  <hr />
+  <section class="mf-variant-gallery container">
+    <h2>Variant — Minimal (Gallery)</h2>
+    <div class="gallery">
+      <img src="../../assets/Checkered.png" alt="">
+      <img src="../../assets/faded.png" alt="">
+      <img src="../../assets/loose.png" alt="">
+      <img src="../../assets/t-shirt.png" alt="">
+    </div>
+  </section>
+  <footer class="container footer">© Minimal Store — example</footer>
+</body>
+</html>

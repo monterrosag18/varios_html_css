@@ -1,0 +1,91 @@
+<!--
+Beauty Store Example
+- Purpose: Soft, product-focused store for cosmetics and skincare.
+- Fonts: 'Libre Baskerville' for headings + 'Inter' for interface.
+- Notes: Emphasize product imagery and simple ingredient badges.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beauty Store — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="b-header">
+    <div class="wrap">
+      <a class="logo" href="#">BLOSSOM</a>
+      <nav>
+        <a href="#">Skincare</a>
+        <a href="#">Makeup</a>
+        <a href="#">Wellness</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Clean Beauty Essentials</h1>
+      <p>Natural formulas, dermatologically tested.</p>
+    </section>
+
+    <section class="products">
+      <div class="grid">
+        <article class="card">
+          <img src="../../assets/t-shirt.png" alt="">
+          <h3>Hydrating Serum</h3>
+          <div class="badge">Vegan</div>
+          <div class="price">$34</div>
+        </article>
+
+        <article class="card">
+          <img src="../../assets/courage.png" alt="">
+          <h3>Gentle Cleanser</h3>
+          <div class="badge">Sensitive</div>
+          <div class="price">$18</div>
+        </article>
+      </div>
+    </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Routine Builder (steps with products) -->
+  <hr />
+  <section class="b-routine wrap">
+    <h2>Variant — Routine Builder</h2>
+    <ol class="routine">
+      <li>Cleanser — Gentle Cleanser</li>
+      <li>Serum — Hydrating Serum</li>
+      <li>Moisturizer — Daily Cream</li>
+    </ol>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Before/After Gallery -->
+  <hr />
+  <section class="b-before wrap">
+    <h2>Variant — Before / After</h2>
+    <div class="ba"><img src="../../assets/portada.jpg" alt="before"><img src="../../assets/vertical.png" alt="after"></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Ingredient Highlights (list) -->
+  <hr />
+  <section class="b-ingredients wrap">
+    <h2>Variant — Ingredients</h2>
+    <ul class="ingredients"><li>Hyaluronic Acid</li><li>Vitamin C</li><li>Niacinamide</li></ul>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Gift Sets (small cards for bundles) -->
+  <hr />
+  <section class="b-gifts wrap">
+    <h2>Variant — Gift Sets</h2>
+    <div class="gifts"><div class="gcard">Starter Kit — $49</div><div class="gcard">Luxury Set — $99</div></div>
+  </section>
+  </main>
+
+  <footer class="wrap footer">© Blossom — beauty example</footer>
+</body>
+</html>

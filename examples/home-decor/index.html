@@ -1,0 +1,82 @@
+<!--
+Home Decor Example
+- Purpose: Warm, magazine-style layout for home goods and decor.
+- Fonts: 'Playfair Display' for headings, 'Montserrat' for UI.
+- Notes: Uses large photography and curated collections.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Home Decor — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hd-header">
+    <div class="wrap">
+      <a class="logo" href="#">HOMELY</a>
+      <nav>
+        <a href="#">Shop</a>
+        <a href="#">Inspiration</a>
+        <a href="#">Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Curated Home Decor</h1>
+      <p>Beautiful pieces that warm up any space.</p>
+      <img src="../../assets/portada.jpg" alt="Decor" class="hero-img">
+    </section>
+
+    <section class="collections">
+      <article class="col-card">
+        <img src="../../assets/vertical.png" alt="">
+        <h3>Textiles</h3>
+      </article>
+
+      <article class="col-card">
+        <img src="../../assets/t-shirt.png" alt="">
+        <h3>Tableware</h3>
+      </article>
+    </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Room Collection (curated sets by room) -->
+  <hr />
+  <section class="hd-room wrap">
+    <h2>Variant — Room Collection</h2>
+    <div class="rooms"><div class="room">Living Room Set</div><div class="room">Bedroom Set</div></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Designer Highlight (designer profile + picks) -->
+  <hr />
+  <section class="hd-designer wrap">
+    <h2>Variant — Designer</h2>
+    <div class="designer"><img src="../../assets/portada.jpg" alt="designer"><div><h3>Designer Name</h3><p>Curator picks and notes.</p></div></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Sale Strip (clearance / sale highlight) -->
+  <hr />
+  <section class="hd-sale wrap">
+    <h2>Variant — Sale Strip</h2>
+    <div class="sale-strip">Summer Sale — Up to 50% off selected items</div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Editorial Grid (magazine style product grid) -->
+  <hr />
+  <section class="hd-editorial wrap">
+    <h2>Variant — Editorial Grid</h2>
+    <div class="ed-grid"><div class="ed-item"><img src="../../assets/vertical.png"></div><div class="ed-item"><img src="../../assets/t-shirt.png"></div></div>
+  </section>
+  </main>
+
+  <footer class="wrap footer">© Homely — home decor example</footer>
+</body>
+</html>

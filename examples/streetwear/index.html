@@ -1,0 +1,123 @@
+<!--
+Streetwear Example
+- Purpose: Bold, youth-oriented storefront with strong typography and badges.
+- Fonts: Poppins / Anton for headlines.
+- Visuals: high-contrast, product drops, and badges.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Streetwear — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="sw-header">
+    <div class="wrap">
+      <a class="logo" href="#">RIOT</a>
+      <nav>
+        <a href="#">Shop</a>
+        <a href="#">Drops</a>
+        <a href="#">Lookbook</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap hero">
+    <h1 class="big">NEW DROP</h1>
+    <p class="lead">Limited pieces. High demand.</p>
+    <div class="tiles">
+      <a class="tile" href="#">
+        <img src="../../assets/t-shirt.png" alt="">
+        <span class="badge">Drop</span>
+        <span class="title">Tape Tee</span>
+      </a>
+      <a class="tile" href="#">
+        <img src="../../assets/courage.png" alt="">
+        <span class="badge">New</span>
+        <span class="title">Graphic</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant A: Drop List — vertical list emphasizing scarcity -->
+  <hr />
+  <section class="sw-drop container">
+    <h2>Variant — Drop List</h2>
+    <ul class="drop-list">
+      <li><img src="../../assets/t-shirt.png" alt=""> Tape Tee — Limited (25 left)</li>
+      <li><img src="../../assets/courage.png" alt=""> Graphic — Restock coming</li>
+    </ul>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Catalog Tiles — alternative tile layout -->
+  <hr />
+  <section class="sw-catalog container">
+    <h2>Variant — Catalog Tiles</h2>
+    <div class="catalog-tiles">
+      <div class="ctile"><img src="../../assets/Checkered.png" alt=""><span>Checkered Shirt</span></div>
+      <div class="ctile"><img src="../../assets/Skinny.png" alt=""><span>Skinny Jeans</span></div>
+      <div class="ctile"><img src="../../assets/faded.png" alt=""><span>Faded Jeans</span></div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Lookbook Grid (visual gallery with captions) -->
+  <hr />
+  <section class="sw-lookbook container">
+    <h2>Variant — Lookbook</h2>
+    <div class="lookbook-grid">
+      <figure><img src="../../assets/t-shirt.png" alt=""><figcaption>Tape Tee</figcaption></figure>
+      <figure><img src="../../assets/vertical.png" alt=""><figcaption>Striped</figcaption></figure>
+      <figure><img src="../../assets/courage.png" alt=""><figcaption>Graphic</figcaption></figure>
+      <figure><img src="../../assets/loose.png" alt=""><figcaption>Loose Fit</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Promo Banner (full-width promo with CTA) -->
+  <hr />
+  <section class="sw-promo container">
+    <h2>Variant — Promo Banner</h2>
+    <div class="promo-banner">
+      <div class="promo-copy">
+        <h3>Weekend Drop — 20% OFF</h3>
+        <p>Limited time offer on selected items.</p>
+        <a class="btn" href="#">Shop Now</a>
+      </div>
+      <img src="../../assets/portada.jpg" alt="promo">
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Collab Spotlight (brand collab highlight) -->
+  <hr />
+  <section class="sw-collab container">
+    <h2>Variant — Collab Spotlight</h2>
+    <div class="collab">
+      <img src="../../assets/vertical.png" alt="collab">
+      <div class="collab-copy">
+        <h3>RIOT x ARTIST — Exclusive Tee</h3>
+        <p>Artist-designed graphic, limited run.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant F: Minimal List (compact product list for quick scanning) -->
+  <hr />
+  <section class="sw-minilist container">
+    <h2>Variant — Minimal List</h2>
+    <ul class="minilist">
+      <li>Tape Tee — $65</li>
+      <li>Graphic Tee — $45</li>
+      <li>Skinny Jeans — $240</li>
+    </ul>
+  </section>
+  <footer class="wrap footer">© RIOT — streetwear concept</footer>
+</body>
+</html>

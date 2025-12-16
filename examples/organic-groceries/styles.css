@@ -1,0 +1,34 @@
+/* Organic Groceries styles */
+:root{--bg:#fbfff8;--card:#fff;--accent:#1f8a42;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Poppins,system-ui;margin:0;background:var(--bg);color:#1b1b1b}
+.wrap{max-width:1000px;margin:0 auto;padding:20px}
+.og-header{padding:12px 0;border-bottom:1px solid #eef6ee}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.og-header nav{float:right}
+.og-header nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+
+.hero{padding:28px 0}
+.hero h1{margin:0}
+.categories{display:flex;gap:12px;margin:12px 0}
+.cat{background:#fff;padding:12px;border-radius:8px}
+
+.products .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--card);padding:12px;border-radius:8px}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:6px}
+.badge{display:inline-block;background:var(--accent);color:#fff;padding:4px 8px;border-radius:6px;font-size:12px;margin-top:8px}
+.price{font-weight:700;margin-top:8px}
+
+/* Variant B: Weekly Box */
+.og-weekly .weekly-box{background:#fff;padding:14px;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+
+/* Variant C: Recipe */
+.og-recipe .recipe{display:flex;gap:12px;align-items:center}
+.og-recipe img{width:220px;border-radius:8px}
+
+/* Variant D: Farmer Spotlight */
+.og-farmer .farmer-card{display:flex;gap:12px;align-items:center;background:#fff;padding:12px;border-radius:8px}
+.og-farmer img{width:96px;height:96px;object-fit:cover;border-radius:8px}
+
+/* Variant E: Promo Strip */
+.og-promo .promo-strip{background:#fff;padding:12px;border-radius:8px;text-align:center;font-weight:600}

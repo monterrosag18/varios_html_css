@@ -1,0 +1,83 @@
+<!--
+Artisan Market Example
+- Purpose: Handcrafted, marketplace-style layout for artisans and makers.
+- Fonts: 'Merriweather' for headings and 'Lato' for UI to evoke craft + readability.
+- Notes: Showcase seller stories and small-batch products. Images are placeholders.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Artisan Market — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="am-header">
+    <div class="wrap">
+      <a class="logo" href="#">HANDMADE</a>
+      <nav>
+        <a href="#">Shop</a>
+        <a href="#">Makers</a>
+        <a href="#">Stories</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Supporting Independent Makers</h1>
+      <p>Discover unique, small-batch items crafted with care.</p>
+    </section>
+
+    <section class="market">
+      <div class="seller">
+        <img src="../../assets/t-shirt.png" alt="maker">
+        <h3>Studio & Co.</h3>
+        <p>Woodwork — small-batch bowls</p>
+      </div>
+
+      <div class="seller">
+        <img src="../../assets/vertical.png" alt="maker">
+        <h3>Textura</h3>
+        <p>Hand-stitched textiles</p>
+      </div>
+    </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Maker Profile (detailed maker card) -->
+  <hr />
+  <section class="am-maker wrap">
+    <h2>Variant — Maker Profile</h2>
+    <div class="maker"><img src="../../assets/t-shirt.png" alt="maker"><div><h3>Studio & Co.</h3><p>Handmade wood bowls and utensils.</p></div></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Market Grid (compact grid for many sellers) -->
+  <hr />
+  <section class="am-grid wrap">
+    <h2>Variant — Market Grid</h2>
+    <div class="mgrid"><div class="mcard">Seller A</div><div class="mcard">Seller B</div><div class="mcard">Seller C</div></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Top Sellers (list with badges) -->
+  <hr />
+  <section class="am-tops wrap">
+    <h2>Variant — Top Sellers</h2>
+    <ul class="tops"><li>Textura — Best Seller</li><li>Studio & Co. — Trending</li></ul>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Workshop Schedule (events) -->
+  <hr />
+  <section class="am-events wrap">
+    <h2>Variant — Workshop Schedule</h2>
+    <div class="events"><div class="event">Woodworking — Sat 10am</div><div class="event">Textile Dye — Sun 2pm</div></div>
+  </section>
+  </main>
+
+  <footer class="wrap footer">© Handmade — artisan market example</footer>
+</body>
+</html>

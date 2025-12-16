@@ -1,0 +1,97 @@
+<!--
+Organic Groceries Example
+- Purpose: Friendly, colorful layout for organic food and groceries.
+- Fonts: 'Poppins' for approachable UI.
+- Notes: Category tiles, product list with badges for 'organic' and 'local'.
+-->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Organic Groceries — Example</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="og-header">
+    <div class="wrap">
+      <a class="logo" href="#">GREENMARKET</a>
+      <nav>
+        <a href="#">Fruits</a>
+        <a href="#">Vegetables</a>
+        <a href="#">Pantry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Farm Fresh & Organic</h1>
+      <p>Delivering seasonal produce straight to your door.</p>
+    </section>
+
+    <section class="categories">
+      <div class="cat">Fruits</div>
+      <div class="cat">Veg</div>
+      <div class="cat">Dairy</div>
+      <div class="cat">Bakery</div>
+    </section>
+
+    <section class="products">
+      <div class="grid">
+        <article class="card">
+          <img src="../../assets/t-shirt.png" alt="Product">
+          <h3>Organic Apples</h3>
+          <div class="badge">Organic</div>
+          <div class="price">$4.50 / kg</div>
+        </article>
+
+        <article class="card">
+          <img src="../../assets/vertical.png" alt="Product">
+          <h3>Local Bread</h3>
+          <div class="badge">Local</div>
+          <div class="price">$3.20</div>
+        </article>
+      </div>
+    </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant B: Weekly Box (subscription-style product box) -->
+  <hr />
+  <section class="og-weekly wrap">
+    <h2>Variant — Weekly Box</h2>
+    <div class="weekly-box">Fresh-picked seasonal box — $24.99 <a class="btn" href="#">Subscribe</a></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant C: Recipe Feature (uses groceries to show a recipe) -->
+  <hr />
+  <section class="og-recipe wrap">
+    <h2>Variant — Recipe</h2>
+    <div class="recipe">
+      <img src="../../assets/portada.jpg" alt="recipe">
+      <div class="recipe-copy"><h3>Apple Crumble</h3><p>Ingredients from the shop.</p></div>
+    </div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant D: Farmer Spotlight (seller card) -->
+  <hr />
+  <section class="og-farmer wrap">
+    <h2>Variant — Farmer Spotlight</h2>
+    <div class="farmer-card"><img src="../../assets/t-shirt.png" alt="farmer"><div><h4>Farm Fresh Co.</h4><p>Local growers since 1998</p></div></div>
+  </section>
+
+  <!-- ---------------------------------------------------------------- -->
+  <!-- Variant E: Promo Strip (horizontal promo) -->
+  <hr />
+  <section class="og-promo wrap">
+    <h2>Variant — Promo Strip</h2>
+    <div class="promo-strip">Free delivery over $50 — Use code <strong>GREEN50</strong></div>
+  </section>
+  </main>
+
+  <footer class="wrap footer">© GreenMarket — example</footer>
+</body>
+</html>
