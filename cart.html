@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - CRUD.STORE</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <!-- Banner superior -->
+    <div class="top-banner">
+        <p>Sign up and get 20% off to your first order. <a href="#" class="signup-link">Sign Up Now</a></p>
+        <button class="close-banner">×</button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>CRUD.STORE</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#" class="nav-link">Shop <span>▼</span></a>
+                    <a href="#" class="nav-link">On Sale</a>
+                    <a href="#" class="nav-link">New Arrivals</a>
+                    <a href="#" class="nav-link">Brands</a>
+                </nav>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="Search for products...">
+                    </div>
+                    <div class="icons">
+                        <a href="cart.html" class="icon-btn">🛒</a>
+                        <a href="#" class="icon-btn">👤</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span>Cart</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h2 class="page-title">Your cart</h2>
+        
+        <div class="cart-layout">
+            <!-- Cart Items -->
+            <div class="cart-items">
+                <!-- Item 1 -->
+                <div class="cart-item">
+                    <img src="assets/Sleeve.png" alt="Gradient Graphic T-shirt" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Gradient Graphic T-shirt</h3>
+                        <p class="item-info">Size: Large</p>
+                        <p class="item-info">Color: White</p>
+                        <p class="item-price">$145</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn">🗑️</button>
+                        <div class="quantity-controls">
+                            <button class="qty-btn">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Item 2 -->
+                <div class="cart-item">
+                    <img src="assets/Checkered.png" alt="Checkered Shirt" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Checkered Shirt</h3>
+                        <p class="item-info">Size: Medium</p>
+                        <p class="item-info">Color: Red</p>
+                        <p class="item-price">$180</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn">🗑️</button>
+                        <div class="quantity-controls">
+                            <button class="qty-btn">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Item 3 -->
+                <div class="cart-item">
+                    <img src="assets/Skinny.png" alt="Skinny Fit Jeans" class="item-image">
+                    <div class="item-details">
+                        <h3 class="item-name">Skinny Fit Jeans</h3>
+                        <p class="item-info">Size: Large</p>
+                        <p class="item-info">Color: Blue</p>
+                        <p class="item-price">$240</p>
+                    </div>
+                    <div class="item-actions">
+                        <button class="delete-btn">🗑️</button>
+                        <div class="quantity-controls">
+                            <button class="qty-btn">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary">
+                <h3 class="summary-title">Order Summary</h3>
+                
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span class="summary-value">$565</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Discount (-20%)</span>
+                    <span class="summary-value discount">-$113</span>
+                </div>
+                
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span class="summary-value">$15</span>
+                </div>
+                
+                <hr class="summary-divider">
+                
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span class="summary-value">$467</span>
+                </div>
+
+                <div class="promo-code">
+                    <div class="promo-input-wrapper">
+                        <span class="promo-icon">🎫</span>
+                        <input type="text" placeholder="Add promo code" class="promo-input">
+                    </div>
+                    <button class="apply-btn">Apply</button>
+                </div>
+
+                <button class="checkout-btn">Go to Checkout →</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2 class="newsletter-title">STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+            <div class="newsletter-form">
+                <div class="email-input-wrapper">
+                    <span class="email-icon">✉️</span>
+                    <input type="email" placeholder="Enter your email address" class="email-input">
+                </div>
+                <button class="subscribe-btn">Subscribe to Newsletter</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Company Info -->
+                <div class="footer-col">
+                    <h3 class="footer-logo">CRUD.STORE</h3>
+                    <p class="footer-text">We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <img src="assets/tw.png" alt="Twitter">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="assets/fb.png" alt="Facebook">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="assets/logo-github 1.png" alt="Instagram">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="assets/logo-github 1.png" alt="GitHub">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Company Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">COMPANY</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+
+                <!-- Help Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">HELP</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- FAQ Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">FAQ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources Links -->
+                <div class="footer-col">
+                    <h4 class="footer-heading">RESOURCES</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p class="copyright">Crudseus.com © 2025, All Rights Reserved</p>
+                <div class="payment-methods">
+                    <img src="assets/pagos.png" alt="Visa" class="payment-icon">
+                    <img src="assets/Visa.png" alt="Visa" class="payment-icon">
+                    <img src="assets/Mastercard.png" alt="Mastercard" class="payment-icon">
+                    <img src="assets/Paypal.png" alt="PayPal" class="payment-icon">
+                    <img src="assets/ Pay.png" alt="Apple Pay" class="payment-icon">
+                    <img src="assets/G Pay.png" alt="Google Pay" class="payment-icon">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
