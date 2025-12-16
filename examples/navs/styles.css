@@ -1,0 +1,25 @@
+/* Estilos para ejemplos de navegación */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,Arial;background:#fff;color:#111}
+.wrap{max-width:1100px;margin:24px auto;padding:20px}
+h1{margin-bottom:18px}
+
+/* Nav horizontal principal */
+.nav-plain{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #eee;padding:12px;border-radius:12px}
+.nav-plain .logo{font-weight:700;text-decoration:none;color:#111}
+.nav-plain .menu{display:flex;gap:16px;list-style:none}
+.nav-plain .menu a{text-decoration:none;color:#333}
+.nav-plain .actions .icon{text-decoration:none;font-size:1.2rem}
+
+/* Nav centrado */
+.nav-centered{margin:20px 0;padding:12px;border:1px solid #eee;border-radius:12px;text-align:center}
+.nav-centered ul{display:inline-flex;gap:18px;list-style:none}
+.nav-centered a{text-decoration:none;color:#333}
+
+/* Nav vertical (sidebar): uso en layout columnar */
+.nav-vertical{width:220px;margin-top:18px;border:1px solid #eee;padding:12px;border-radius:12px}
+.nav-vertical ul{list-style:none}
+.nav-vertical li{margin:10px 0}
+.nav-vertical a{text-decoration:none;color:#333}
+
+/* Nota: estos menús no incluyen comportamiento JS (ej. dropdown) — son para diseño y estructura */

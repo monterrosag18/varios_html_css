@@ -1,0 +1,77 @@
+/* estilos para el ejemplo del carrito
+   Comentarios explicativos antes de cada bloque indican la finalidad.
+*/
+
+/* Reset muy simple para evitar sorpresas entre navegadores */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --max-width: 1100px;
+  --gap: 20px;
+  --radius: 12px;
+  --accent: #000;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #111;
+  background: #fff;
+  line-height: 1.4;
+}
+
+/* Contenedor central que limita el ancho */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header sencillo con logo a la izquierda y nav a la derecha */
+.header { border-bottom: 1px solid #eee; }
+.header .container { display:flex; align-items:center; justify-content:space-between; }
+.logo { font-weight:700; font-size:1.2rem; text-decoration:none; color:var(--accent); }
+.header-nav .icon { text-decoration:none; font-size:1.2rem; }
+
+.title { font-size:2rem; margin:20px 0; }
+
+/* Layout de la página: grid con dos columnas */
+.cart-layout {
+  display:grid;
+  grid-template-columns: 1fr 340px; /* izquierda flexible, derecha fijo */
+  gap: var(--gap);
+}
+
+/* Lista de items: estilo de la tarjeta del producto */
+.cart-items { background:#fafafa; padding:16px; border-radius:var(--radius); }
+.cart-item { display:flex; gap:12px; padding:12px 0; align-items:center; border-bottom:1px solid #eee; }
+.cart-item:last-child { border-bottom:none; }
+.item-image { width:84px; height:84px; object-fit:cover; border-radius:8px; background:#fff; }
+.item-details { flex:1; }
+.item-name { font-size:1rem; font-weight:600; }
+.item-meta { font-size:0.9rem; color:#666; margin-top:6px; }
+.item-price { font-weight:700; margin-top:8px; }
+.item-controls { text-align:right; }
+.delete { display:inline-block; color:#c33; text-decoration:none; font-size:0.9rem; margin-bottom:8px; }
+.quantity { display:inline-flex; align-items:center; gap:8px; background:#fff; padding:6px 10px; border-radius:999px; border:1px solid #eee; }
+.qty-btn { cursor:default; }
+
+/* Aside: resumen */
+.order-summary { background:#fff; padding:20px; border-radius:var(--radius); border:1px solid #eee; }
+.order-summary h2 { margin-bottom:12px; }
+.summary-list .row { display:flex; justify-content:space-between; margin:8px 0; }
+.summary-list .neg { color:#c33; }
+.summary-list .total dt { font-weight:700; }
+
+/* Promo y botones */
+.promo { display:flex; gap:8px; margin:16px 0; }
+.promo input { flex:1; padding:10px 12px; border-radius:60px; border:1px solid #eee; }
+.btn { display:inline-block; padding:10px 14px; border-radius:60px; text-decoration:none; background:#f0f0f0; color:#111; }
+.btn.primary { width:100%; background:var(--accent); color:#fff; font-weight:600; text-align:center; }
+
+/* Footer */
+.footer { border-top:1px solid #eee; margin-top:40px; padding:20px 0; text-align:center; color:#666; }
+
+/* Responsive: en pantallas pequeñas la columna derecha pasa abajo */
+@media (max-width:900px) {
+  .cart-layout { grid-template-columns: 1fr; }
+}

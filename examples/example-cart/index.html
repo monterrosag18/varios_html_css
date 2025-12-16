@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejemplo - Carrito (comentado)</title>
+  <!-- Enlace a la hoja de estilos del ejemplo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    Carrito simplificado: estructura pensada para mostrar visualmente
+    cómo se organiza el HTML de un carrito en dos columnas (items + resumen)
+  -->
+
+  <!-- Header simple con logo y enlace al carrito -->
+  <header class="header">
+    <div class="container">
+      <!-- Logo: enlace que vuelve a la home -->
+      <a href="#" class="logo">CRUD.STORE</a>
+
+      <!-- Icono de carrito como enlace (navegación visual) -->
+      <nav class="header-nav">
+        <a href="#" class="icon">🛒</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título de la página -->
+  <main class="container main">
+    <h1 class="title">Your cart</h1>
+
+    <!-- Layout en dos columnas: la izquierda los items, la derecha el resumen -->
+    <div class="cart-layout">
+
+      <!-- Lista de items del carrito -->
+      <section class="cart-items">
+        <!-- Item individual: cada tarjeta contiene imagen, detalles y controles -->
+        <article class="cart-item">
+          <!-- Imagen del producto (usa tu carpeta assets) -->
+          <img src="../../assets/t-shirt.png" alt="T-shirt" class="item-image">
+
+          <!-- Detalles: nombre, talla, color y precio -->
+          <div class="item-details">
+            <h2 class="item-name">Gradient Graphic T-shirt</h2>
+            <p class="item-meta">Size: Large · Color: White</p>
+            <p class="item-price">$145</p>
+          </div>
+
+          <!-- Controles visuales: eliminar y cantidad (no funcional) -->
+          <div class="item-controls">
+            <a href="#" class="delete">Eliminar</a>
+            <div class="quantity">
+              <span class="qty-btn">−</span>
+              <span class="qty">1</span>
+              <span class="qty-btn">+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Puedes duplicar el bloque anterior para más items -->
+
+      </section>
+
+      <!-- Resumen de orden: subtotal, descuento, envío y total -->
+      <aside class="order-summary">
+        <h2>Order Summary</h2>
+        <dl class="summary-list">
+          <!-- Usamos <dl> para emparejar etiqueta/valor -->
+          <div class="row"><dt>Subtotal</dt><dd>$565</dd></div>
+          <div class="row"><dt>Discount (-20%)</dt><dd class="neg">-$113</dd></div>
+          <div class="row"><dt>Delivery</dt><dd>$15</dd></div>
+          <hr>
+          <div class="row total"><dt>Total</dt><dd>$467</dd></div>
+        </dl>
+
+        <!-- Campo promocional visual -->
+        <div class="promo">
+          <input type="text" placeholder="Add promo code" aria-label="promo code">
+          <a href="#" class="btn">Apply</a>
+        </div>
+
+        <!-- Botón de checkout (enlace) -->
+        <a href="#" class="btn primary">Go to Checkout →</a>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer simple -->
+  <footer class="footer">
+    <div class="container">© CRUD.STORE</div>
+  </footer>
+
+</body>
+</html>

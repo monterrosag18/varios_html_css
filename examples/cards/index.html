@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejemplo - Cards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Grid de cards: cada tarjeta muestra imagen, título, texto y acciones -->
+  <main class="wrap">
+    <h1>Cards - Componentes reutilizables</h1>
+
+    <section class="cards-grid">
+      <!-- Card simple -->
+      <article class="card">
+        <!-- Imagen de la card -->
+        <img src="../../assets/t-shirt.png" alt="T-shirt" class="card-img">
+        <!-- Título de la card -->
+        <h2 class="card-title">T-shirt with Tape Details</h2>
+        <!-- Descripción breve -->
+        <p class="card-desc">Minimal tee con detalles en las mangas y corte moderno.</p>
+        <!-- Acciones: precio + botón -->
+        <div class="card-footer">
+          <span class="price">$120</span>
+          <a href="#" class="btn">Buy</a>
+        </div>
+      </article>
+
+      <!-- Card con etiqueta "on sale" -->
+      <article class="card sale">
+        <span class="badge">-20%</span>
+        <img src="../../assets/Skinny.png" alt="Jeans" class="card-img">
+        <h2 class="card-title">Skinny Fit Jeans</h2>
+        <p class="card-desc">Jeans ajustados con lavado degradado.</p>
+        <div class="card-footer">
+          <span class="price">$240 <small class="old">$300</small></span>
+          <a href="#" class="btn outline">Details</a>
+        </div>
+      </article>
+
+      <!-- Card minimalista -->
+      <article class="card minimal">
+        <img src="../../assets/Checkered.png" alt="Checkered" class="card-img">
+        <h2 class="card-title">Checkered Shirt</h2>
+        <p class="card-desc">Camisa a cuadros con corte clásico.</p>
+        <div class="card-footer">
+          <span class="price">$180</span>
+          <a href="#" class="btn">Buy</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

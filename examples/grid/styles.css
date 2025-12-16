@@ -1,0 +1,6 @@
+/* Grid responsive básico */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,Arial;background:#fff;color:#111}
+.wrap{max-width:1100px;margin:24px auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:#f5f5f5;border-radius:8px;padding:20px;text-align:center;font-weight:700;color:#333}
