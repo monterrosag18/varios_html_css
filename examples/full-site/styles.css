@@ -1,0 +1,62 @@
+/* Copia del archivo styles.css del proyecto principal, adaptada para el ejemplo.
+   Las rutas de imágenes apuntan a ../../assets/ para reutilizar las imágenes
+   que ya están en la carpeta principal `assets/`.
+
+   Comentarios: cada bloque de reglas está precedido por una breve explicación
+   de su propósito para que puedas entender y reutilizar fácilmente.
+*/
+
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Tipografía y color base */
+body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #000; background: #fff; }
+
+/* Contenedor central */
+.container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+
+/* Banner superior: se usa para promociones rápidas */
+.barra-promo { background: #000; color: #fff; text-align: center; padding: 10px; font-size: 14px; position: relative; }
+.barra-promo a { color: #fff; text-decoration: underline; }
+.cerrar-btn { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: none; border: none; color: #fff; font-size: 20px; }
+
+/* Header: logo, menu y buscador */
+.header { padding: 20px 0; border-bottom: 1px solid #eee; }
+.header-content { display:flex; align-items:center; justify-content:space-between; gap: 40px; }
+.logo { font-size: 28px; font-weight: 800; }
+.nav-menu ul { display:flex; gap:30px; }
+.buscador { flex:1; max-width:500px; background:#f5f5f5; border-radius:60px; padding:12px 20px; display:flex; align-items:center; gap:10px; }
+.buscador input { flex:1; border:none; background:transparent; outline:none; }
+.header-icons { display:flex; gap:15px; font-size:20px; }
+
+/* Hero: presentación principal */
+.hero { background:#f2f0f1; padding:40px 0; }
+.hero-content { display:flex; align-items:center; gap:40px; }
+.hero-left { flex:1; max-width:550px; }
+.hero-left h1 { font-size:48px; font-weight:800; margin-bottom:18px; }
+.btn-principal { display:inline-block; background:#000; color:#fff; padding:12px 36px; border-radius:60px; }
+.stats { display:flex; gap:30px; margin-top:24px; }
+.linea { width:1px; background:#ddd; }
+.hero-right { flex:1; position:relative; }
+.hero-img { width:100%; max-width:600px; }
+.star { position:absolute; width:60px; }
+.star-1 { top:50px; right:20px; }
+.star-2 { bottom:100px; left:20px; width:80px; }
+
+/* Productos: grid y cards */
+.productos { padding:60px 0; }
+.section-title { text-align:center; font-size:42px; font-weight:800; margin-bottom:30px; }
+.productos-grid { display:grid; grid-template-columns: repeat(4,1fr); gap:20px; }
+.producto-card { background:#fff; border-radius:12px; overflow:hidden; }
+.producto-img { background:#f5f5f5; aspect-ratio:1; }
+.producto-img img { width:100%; height:100%; object-fit:contain; }
+.precio { font-weight:700; }
+
+/* Footer básico */
+.footer { background:#f8f8f8; padding:30px 0; margin-top:40px; }
+.footer-content { display:flex; justify-content:space-between; gap:30px; }
+.footer-brand { max-width:320px; }
+.pagos img { height:28px; }
+
+/* Responsive simple para el ejemplo */
+@media (max-width:900px){ .productos-grid { grid-template-columns: repeat(2,1fr); } .hero-content{flex-direction:column;} }

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejemplo - Formularios (comentados)</title>
+  <!-- Enlace a la hoja de estilos del ejemplo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    FORMULARIO: ejemplo de formulario de contacto / suscripción
+    Explicación: cada bloque HTML tiene un comentario que explica su uso.
+    Este formulario es 100% visual; no tiene JS ni envío real.
+  -->
+
+  <!-- Contenedor central que limita el ancho de lectura -->
+  <main class="wrap">
+
+    <!-- Título principal de la página -->
+    <h1>Formularios - Ejemplo comentado</h1>
+
+    <!-- Formulario: usamos <form> por semanticidad aunque no se envíe -->
+    <form class="form-card" action="#" method="GET" novalidate>
+
+      <!-- Campo: Nombre completo -->
+      <label for="name">Nombre completo</label>
+      <input id="name" name="name" type="text" placeholder="Tu nombre" />
+      <!-- Nota: use placeholder para guía, use label por accesibilidad -->
+
+      <!-- Campo: Email -->
+      <label for="email">Correo electrónico</label>
+      <input id="email" name="email" type="email" placeholder="correo@ejemplo.com" />
+
+      <!-- Campo: Mensaje (textarea) -->
+      <label for="message">Mensaje</label>
+      <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+      <!-- Controles: checkbox y select -->
+      <div class="row">
+        <label class="checkbox">
+          <input type="checkbox" name="subscribe" />
+          Suscribirme al newsletter
+        </label>
+
+        <label for="topic">Interés</label>
+        <select id="topic" name="topic">
+          <option value="general">General</option>
+          <option value="sales">Ofertas</option>
+          <option value="support">Soporte</option>
+        </select>
+      </div>
+
+      <!-- Acciones: botones (el submit hace GET a #, solo visual) -->
+      <div class="actions">
+        <button type="submit" class="btn primary">Enviar</button>
+        <button type="reset" class="btn outline">Limpiar</button>
+      </div>
+
+      <!-- Mensaje de ayuda visual -->
+      <p class="hint">Nota: este formulario es un ejemplo visual, no envía datos.</p>
+    </form>
+
+  </main>
+</body>
+</html>

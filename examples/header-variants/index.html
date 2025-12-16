@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejemplo - Header Variantes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Header - Variantes comentadas</h1>
+
+    <!-- Variante 1: Header sencillo (logo + nav) -->
+    <header class="header-simple">
+      <!-- Logo: suele apuntar a la home -->
+      <a href="#" class="logo">CRUD.STORE</a>
+
+      <!-- Menú principal: lista horizontal de enlaces -->
+      <nav>
+        <ul class="menu">
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Brands</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones a la derecha (carrito, cuenta) -->
+      <div class="actions">
+        <a href="#" class="icon">🛒</a>
+        <a href="#" class="icon">👤</a>
+      </div>
+    </header>
+
+    <!-- Variante 2: Header con búsqueda grande -->
+    <header class="header-search">
+      <a href="#" class="logo">CRUD.STORE</a>
+      <div class="search">
+        <!-- Input enfocado en búsquedas, decorado para parecer real -->
+        <input type="search" placeholder="Search for products..." aria-label="search" />
+      </div>
+      <div class="actions">
+        <a href="#" class="icon">🛒</a>
+      </div>
+    </header>
+
+    <!-- Variante 3: Header centrado (landing) -->
+    <header class="header-centered">
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+  </main>
+</body>
+</html>

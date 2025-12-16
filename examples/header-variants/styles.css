@@ -1,0 +1,24 @@
+/* Header variants styles: comenta la estructura visual de cada header */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,Arial;background:#fff;color:#111}
+.wrap{max-width:1100px;margin:24px auto;padding:20px}
+h1{margin-bottom:18px}
+
+/* Header simple: logo + nav + acciones */
+.header-simple{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #eee;padding:12px;border-radius:10px}
+.header-simple .logo{font-weight:700;text-decoration:none;color:#111}
+.header-simple .menu{display:flex;gap:16px;list-style:none}
+.header-simple .menu a{text-decoration:none;color:#333}
+.header-simple .actions .icon{text-decoration:none;font-size:1.2rem}
+
+/* Header con búsqueda: la búsqueda es el centro visual */
+.header-search{display:flex;align-items:center;gap:12px;border:1px solid #eee;padding:12px;border-radius:10px;margin-top:12px}
+.header-search .search{flex:1}
+.header-search input{width:100%;padding:12px 16px;border-radius:999px;border:1px solid #e6e6e6}
+
+/* Header centrado: ideal para landings minimalistas */
+.header-centered{margin-top:12px;border:1px solid #eee;padding:12px;border-radius:10px;text-align:center}
+.header-centered ul{display:inline-flex;gap:18px;list-style:none}
+.header-centered a{text-decoration:none;color:#333}
+
+/* Nota: estos headers son visuales. Para headers responsivos con mobile-menu usar CSS adicional o JS opcional (no incluido) */

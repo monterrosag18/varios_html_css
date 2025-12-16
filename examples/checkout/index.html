@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejemplo - Checkout (comentado)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Checkout - Ejemplo estructurado</h1>
+
+    <!-- Layout: dos columnas (formulario de envío + resumen del pedido) -->
+    <div class="checkout-grid">
+
+      <!-- Formulario de envío y pago -->
+      <section class="checkout-form">
+        <h2>Shipping & Payment</h2>
+
+        <!-- Grupo: dirección -->
+        <label for="fullname">Full name</label>
+        <input id="fullname" name="fullname" type="text" placeholder="John Doe">
+
+        <label for="address">Address</label>
+        <input id="address" name="address" type="text" placeholder="123 Main St">
+
+        <div class="row">
+          <label for="city">City</label>
+          <label for="zip">ZIP</label>
+        </div>
+        <div class="row">
+          <input id="city" name="city" type="text" placeholder="City">
+          <input id="zip" name="zip" type="text" placeholder="ZIP">
+        </div>
+
+        <!-- Grupo: tarjeta (visual) -->
+        <label for="card">Card number</label>
+        <input id="card" name="card" type="text" placeholder="1234 5678 9012 3456">
+
+        <div class="row small">
+          <input id="exp" name="exp" type="text" placeholder="MM/YY">
+          <input id="cvc" name="cvc" type="text" placeholder="CVC">
+        </div>
+
+        <!-- Botón de pago (enlace visual para demo) -->
+        <a href="#" class="btn primary">Pay $467</a>
+      </section>
+
+      <!-- Resumen del pedido -->
+      <aside class="checkout-summary">
+        <h2>Your order</h2>
+        <ul class="items">
+          <li>
+            <img src="../../assets/t-shirt.png" alt="tshirt">
+            <div class="meta">
+              <strong>Gradient Graphic T-shirt</strong>
+              <span>Qty: 1</span>
+            </div>
+            <span class="price">$145</span>
+          </li>
+          <!-- duplicar para más items -->
+        </ul>
+
+        <div class="totals">
+          <div class="row"><span>Subtotal</span><span>$565</span></div>
+          <div class="row"><span>Discount</span><span>-$113</span></div>
+          <div class="row total"><strong>Total</strong><strong>$467</strong></div>
+        </div>
+
+      </aside>
+
+    </div>
+  </main>
+</body>
+</html>

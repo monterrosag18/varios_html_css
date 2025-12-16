@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!--
+  Copia comentada de la página principal del proyecto.
+  Comentarios explican la función de secciones, cómo enlazan y cómo usar las imágenes.
+  Esta copia vive en `examples/full-site/` y usa las imágenes desde `../../assets/`.
+  Para ver: abrir `examples/full-site/index.html` en el navegador.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CRUD.STORE - Ejemplo completo (comentado)</title>
+  <!-- Usamos la hoja de estilos local de este ejemplo para que sea autónomo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- BANNER PROMOCIONAL: comunica ofertas en la parte superior. -->
+  <div class="barra-promo">
+    <!-- Texto informativo; el enlace puede llevar al registro o a una landing -->
+    <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+    <!-- Botón visual para cerrar el banner; en un proyecto real necesitaría JS -->
+    <button class="cerrar-btn">×</button>
+  </div>
+
+  <!-- HEADER: logo, navegación principal y buscador -->
+  <header class="header">
+    <div class="container header-content">
+      <!-- Logo: normalmente enlaza a la home -->
+      <a href="index.html" class="logo">CRUD.STORE</a>
+
+      <!-- Menú principal: enlaces a secciones del sitio -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="category.html">Shop ▼</a></li>
+          <li><a href="#">On Sale</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Brands</a></li>
+        </ul>
+      </nav>
+
+      <!-- Buscador visual: mejora la experiencia, requiere JS para búsquedas reales -->
+      <div class="buscador">
+        <span>🔍</span>
+        <input type="text" placeholder="Search for products...">
+      </div>
+
+      <!-- Iconos de acciones: carrito y cuenta. Enlaces a páginas internas -->
+      <div class="header-icons">
+        <a href="cart.html">🛒</a>
+        <a href="#">👤</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO: sección principal que presenta el producto o idea de la tienda -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-left">
+        <!-- Título grande: atrae la atención -->
+        <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+        <!-- Párrafo descriptivo -->
+        <p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.</p>
+        <!-- CTA (call to action): enlaza a la categoría o listado de productos -->
+        <a href="category.html" class="btn-principal">Shop Now</a>
+
+        <!-- Estadísticas de ejemplo: aportan confianza (número de marcas, productos, clientes) -->
+        <div class="stats">
+          <div class="stat-item"><h3>200+</h3><p>International Brands</p></div>
+          <div class="linea"></div>
+          <div class="stat-item"><h3>2,000+</h3><p>High-Quality Products</p></div>
+          <div class="linea"></div>
+          <div class="stat-item"><h3>30,000+</h3><p>Happy Customers</p></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Imagen principal: situada en assets/ del repo raíz (../../assets) -->
+        <img src="../../assets/portada.jpg" alt="modelos" class="hero-img">
+        <!-- Elementos decorativos (estrellas) -->
+        <img src="../../assets/Vector-10.png" class="star star-1" alt="decor">
+        <img src="../../assets/Vector-11.png" class="star star-2" alt="decor">
+      </div>
+    </div>
+  </section>
+
+  <!-- Resto de secciones: marcas, productos destacados, reseñas y footer. -->
+  <!-- Marcas: barra con nombres de marcas (visual) -->
+  <div class="brands-bar"><div class="container"><div class="brands">
+    <span>VERSACE</span><span>ZARA</span><span>GUCCI</span><span>PRADA</span><span>Calvin Klein</span>
+  </div></div></div>
+
+  <!-- NEW ARRIVALS: grid de productos (cada tarjeta enlaza a product.html) -->
+  <section class="productos">
+    <div class="container">
+      <h2 class="section-title">NEW ARRIVALS</h2>
+      <div class="productos-grid">
+        <a href="product.html" class="producto-card"><div class="producto-img"><img src="../../assets/t-shirt.png" alt="T-shirt"></div><h3>T-shirt with Tape Details</h3><div class="stars">★★★★<span class="half">★</span><span class="num">4.5/5</span></div><div class="precio">$120</div></a>
+        <a href="product.html" class="producto-card"><div class="producto-img"><img src="../../assets/Skinny.png" alt="Jeans"></div><h3>Skinny Fit Jeans</h3><div class="stars">★★★<span class="half">★</span><span class="empty">☆</span><span class="num">3.5/5</span></div><div class="precio">$240 <span class="precio-old">$260</span> <span class="desc">-20%</span></div></a>
+        <a href="product.html" class="producto-card"><div class="producto-img"><img src="../../assets/Checkered.png" alt="Camisa"></div><h3>Checkered Shirt</h3><div class="stars">★★★★<span class="half">★</span><span class="num">4.5/5</span></div><div class="precio">$180</div></a>
+        <a href="product.html" class="producto-card"><div class="producto-img"><img src="../../assets/Sleeve.png" alt="T-shirt rayas"></div><h3>Sleeve Striped T-shirt</h3><div class="stars">★★★★<span class="half">★</span><span class="num">4.5/5</span></div><div class="precio">$130 <span class="precio-old">$160</span> <span class="desc">-30%</span></div></a>
+      </div>
+      <div class="centrar"><a href="category.html" class="btn-ver-mas">View All</a></div>
+    </div>
+  </section>
+
+  <!-- Footer simplificado (en el ejemplo incluimos sólo lo esencial) -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>CRUD.STORE</h3>
+        <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>Crudzaso.com © 2000-2025, All Rights Reserved</p>
+        <div class="pagos">
+          <img src="../../assets/Visa.png" alt="visa">
+          <img src="../../assets/Mastercard.png" alt="mc">
+          <img src="../../assets/Paypal.png" alt="pp">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
