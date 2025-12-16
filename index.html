@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD.STORE - Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- fuentes de google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- barra de arriba con la promo -->
+    <div class="barra-promo">
+        <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+        <button class="cerrar-btn">×</button>
+    </div>
+
+    <!-- header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">CRUD.STORE</a>
+                
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="category.html">Shop ▼</a></li>
+                        <li><a href="#">On Sale</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Brands</a></li>
+                    </ul>
+                </nav>
+
+                <div class="buscador">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search for products...">
+                </div>
+
+                <div class="header-icons">
+                    <a href="#">🛒</a>
+                    <a href="#">👤</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+                    <p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.</p>
+                    <a href="category.html" class="btn-principal">Shop Now</a>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>200+</h3>
+                            <p>International Brands</p>
+                        </div>
+                        <div class="linea"></div>
+                        <div class="stat-item">
+                            <h3>2,000+</h3>
+                            <p>High-Quality Products</p>
+                        </div>
+                        <div class="linea"></div>
+                        <div class="stat-item">
+                            <h3>30,000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <img src="assets/portada.jpg" alt="modelos" class="hero-img">
+                    <img src="assets/Vector-10.png" class="star star-1" alt="">
+                    <img src="assets/Vector-11.png" class="star star-2" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- barra de marcas -->
+    <div class="brands-bar">
+        <div class="container">
+            <div class="brands">
+                <span>VERSACE</span>
+                <span>ZARA</span>
+                <span>GUCCI</span>
+                <span>PRADA</span>
+                <span>Calvin Klein</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- nuevos productos -->
+    <section class="productos">
+        <div class="container">
+            <h2 class="section-title">NEW ARRIVALS</h2>
+            
+            <div class="productos-grid">
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/t-shirt.png" alt="T-shirt">
+                    </div>
+                    <h3>T-shirt with Tape Details</h3>
+                    <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                    <div class="precio">$120</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/Skinny.png" alt="Jeans">
+                    </div>
+                    <h3>Skinny Fit Jeans</h3>
+                    <div class="stars">★★★<span class="half">★</span><span class="empty">☆</span> <span class="num">3.5/5</span></div>
+                    <div class="precio">
+                        $240 <span class="precio-old">$260</span> <span class="desc">-20%</span>
+                    </div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/Checkered.png" alt="Camisa">
+                    </div>
+                    <h3>Checkered Shirt</h3>
+                    <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                    <div class="precio">$180</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/Sleeve.png" alt="T-shirt rayas">
+                    </div>
+                    <h3>Sleeve Striped T-shirt</h3>
+                    <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                    <div class="precio">
+                        $130 <span class="precio-old">$160</span> <span class="desc">-30%</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="centrar">
+                <a href="category.html" class="btn-ver-mas">View All</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- top selling -->
+    <section class="productos top-selling">
+        <div class="container">
+            <h2 class="section-title">TOP SELLING</h2>
+            
+            <div class="productos-grid">
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/vertical.png" alt="Camisa">
+                    </div>
+                    <h3>Vertical Striped Shirt</h3>
+                    <div class="stars">★★★★★ <span class="num">5.0/5</span></div>
+                    <div class="precio">
+                        $212 <span class="precio-old">$232</span> <span class="desc">-20%</span>
+                    </div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/courage.png" alt="Graphic">
+                    </div>
+                    <h3>Courage Graphic T-shirt</h3>
+                    <div class="stars">★★★★<span class="empty">☆</span> <span class="num">4.0/5</span></div>
+                    <div class="precio">$145</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/loose.png" alt="Bermudas">
+                    </div>
+                    <h3>Loose Fit Bermuda Shorts</h3>
+                    <div class="stars">★★★<span class="empty">☆☆</span> <span class="num">3.0/5</span></div>
+                    <div class="precio">$80</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/faded.png" alt="Jeans">
+                    </div>
+                    <h3>Faded Skinny Jeans</h3>
+                    <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                    <div class="precio">$210</div>
+                </a>
+            </div>
+
+            <div class="centrar">
+                <a href="category.html" class="btn-ver-mas">View All</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- browse by style -->
+    <section class="browse-style">
+        <div class="container">
+            <h2 class="section-title">BROWSE BY DRESS STYLE</h2>
+            
+            <div class="estilos-grid">
+                <a href="category.html" class="estilo-card casual">
+                    <span>Casual</span>
+                    <img src="assets/Frame 61.png" alt="">
+                </a>
+                <a href="category.html" class="estilo-card formal">
+                    <span>Formal</span>
+                    <img src="assets/Frame 62.png" alt="">
+                </a>
+                <a href="category.html" class="estilo-card party">
+                    <span>Party</span>
+                    <img src="assets/Frame 63.png" alt="">
+                </a>
+                <a href="category.html" class="estilo-card gym">
+                    <span>Gym</span>
+                    <img src="assets/Frame 64.png" alt="">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- reseñas -->
+    <section class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">OUR HAPPY CUSTOMERS</h2>
+            
+            <div class="reviews-container">
+                <div class="review-box">
+                    <div class="review-stars">★★★★★</div>
+                    <h4>Sarah M. <span class="check">✓</span></h4>
+                    <p>"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."</p>
+                </div>
+
+                <div class="review-box">
+                    <div class="review-stars">★★★★★</div>
+                    <h4>Alex K. <span class="check">✓</span></h4>
+                    <p>"Finding clothes that align with my personal style used to be a challenge until I discovered Shop.co. The range of options they offer is truly remarkable."</p>
+                </div>
+
+                <div class="review-box">
+                    <div class="review-stars">★★★★★</div>
+                    <h4>James L. <span class="check">✓</span></h4>
+                    <p>"As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have stumbled upon Shop.co. The selection of clothes is not only diverse but also on-point."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-wrapper">
+                        <span>✉</span>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button type="submit">Subscribe to Newsletter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CRUD.STORE</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <a href="#"><img src="assets/tw.png" alt="tw"></a>
+                        <a href="#"><img src="assets/fb.png" alt="fb"></a>
+                        <a href="#"><img src="assets/Icon.png" alt="ig"></a>
+                        <a href="#"><img src="assets/logo-github 1.png" alt="gh"></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Features</a>
+                    <a href="#">Works</a>
+                    <a href="#">Career</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>HELP</h4>
+                    <a href="#">Customer Support</a>
+                    <a href="#">Delivery Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>FAQ</h4>
+                    <a href="#">Account</a>
+                    <a href="#">Manage Deliveries</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Payments</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>RESOURCES</h4>
+                    <a href="#">Free eBooks</a>
+                    <a href="#">Development Tutorial</a>
+                    <a href="#">How to - Blog</a>
+                    <a href="#">Youtube Playlist</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Crudzaso.com © 2000-2025, All Rights Reserved</p>
+                <div class="pagos">
+                    <img src="assets/Visa.png" alt="visa">
+                    <img src="assets/Mastercard.png" alt="mc">
+                    <img src="assets/Paypal.png" alt="pp">
+                    <img src="assets/ Pay.png" alt="apple">
+                    <img src="assets/G Pay.png" alt="gpay">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

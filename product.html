@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto - CRUD.STORE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- banner promo -->
+    <div class="barra-promo">
+        <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+        <button class="cerrar-btn">×</button>
+    </div>
+
+    <!-- header (igual que en index) -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">CRUD.STORE</a>
+                
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="category.html">Shop ▼</a></li>
+                        <li><a href="#">On Sale</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Brands</a></li>
+                    </ul>
+                </nav>
+
+                <div class="buscador">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search for products...">
+                </div>
+
+                <div class="header-icons">
+                    <a href="#">🛒</a>
+                    <a href="#">👤</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> › 
+            <a href="category.html">Shop</a> › 
+            <a href="#">Men</a> › 
+            <span>T-shirts</span>
+        </div>
+    </div>
+
+    <!-- producto -->
+    <section class="producto-detalle">
+        <div class="container">
+            <div class="producto-grid">
+                <!-- imagenes -->
+                <div class="producto-galeria">
+                    <div class="thumbs">
+                        <div class="thumb active">
+                            <img src="assets/1.png" alt="vista 1">
+                        </div>
+                        <div class="thumb">
+                            <img src="assets/2.png" alt="vista 2">
+                        </div>
+                        <div class="thumb">
+                            <img src="assets/3.png" alt="vista 3">
+                        </div>
+                    </div>
+                    <div class="img-principal">
+                        <img src="assets/derecha.png" alt="producto" id="imgPrincipal">
+                    </div>
+                </div>
+
+                <!-- info del producto -->
+                <div class="producto-info">
+                    <h1>One Life Graphic T-shirt</h1>
+                    
+                    <div class="rating-producto">
+                        <span class="stars-big">★★★★<span class="half">★</span></span>
+                        <span>4.5/5</span>
+                    </div>
+
+                    <div class="precios">
+                        <span class="precio-actual">$260</span>
+                        <span class="precio-viejo">$300</span>
+                        <span class="descuento">-40%</span>
+                    </div>
+
+                    <p class="descripcion">This graphic t-shirt which is perfect for any occasion. Crafted from a soft and breathable fabric, it offers superior comfort and style.</p>
+
+                    <hr>
+
+                    <!-- colores -->
+                    <div class="opcion">
+                        <p>Select Colors</p>
+                        <div class="colores">
+                            <button class="color-btn active" style="background:#4F4631;">✓</button>
+                            <button class="color-btn" style="background:#314F4A;"></button>
+                            <button class="color-btn" style="background:#31344F;"></button>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <!-- tallas -->
+                    <div class="opcion">
+                        <p>Choose Size</p>
+                        <div class="tallas">
+                            <button class="talla-btn">Small</button>
+                            <button class="talla-btn">Medium</button>
+                            <button class="talla-btn active">Large</button>
+                            <button class="talla-btn">X-Large</button>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <!-- cantidad y agregar -->
+                    <div class="acciones">
+                        <div class="cantidad">
+                            <button class="menos">−</button>
+                            <span id="qty">1</span>
+                            <button class="mas">+</button>
+                        </div>
+                        <button class="btn-agregar">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- tabs de info -->
+    <section class="tabs-section">
+        <div class="container">
+            <div class="tabs-header">
+                <button class="tab-btn">Product Details</button>
+                <button class="tab-btn active">Rating & Reviews</button>
+                <button class="tab-btn">FAQs</button>
+            </div>
+
+            <!-- reviews -->
+            <div class="reviews-producto">
+                <div class="reviews-top">
+                    <h3>All Reviews <span>(451)</span></h3>
+                    <div class="reviews-actions">
+                        <select>
+                            <option>Latest</option>
+                            <option>Oldest</option>
+                        </select>
+                        <button class="btn-escribir">Write a Review</button>
+                    </div>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★★</span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Samantha D. <span class="verificado">✓</span></h4>
+                        <p>"I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable. As a fellow designer, I appreciate the attention to detail."</p>
+                        <span class="fecha">Posted on August 14, 2023</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★★</span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Alex M. <span class="verificado">✓</span></h4>
+                        <p>"The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch. Being a UI/UX designer myself, I'm quite picky about aesthetics."</p>
+                        <span class="fecha">Posted on August 15, 2023</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★<span class="empty">☆</span></span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Ethan R. <span class="verificado">✓</span></h4>
+                        <p>"This t-shirt is a must-have for anyone who appreciates good design. The minimalistic yet stylish pattern caught my eye, and the fit is perfect."</p>
+                        <span class="fecha">Posted on August 16, 2023</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★<span class="empty">☆</span></span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Olivia P. <span class="verificado">✓</span></h4>
+                        <p>"As a UI/UX enthusiast, I value simplicity and functionality. This t-shirt not only represents those principles but also feels great to wear."</p>
+                        <span class="fecha">Posted on August 17, 2023</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★<span class="empty">☆</span></span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Liam K. <span class="verificado">✓</span></h4>
+                        <p>"This t-shirt is a fusion of comfort and creativity. The fabric is soft, and the design speaks volumes about the designer's skill."</p>
+                        <span class="fecha">Posted on August 18, 2023</span>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="estrellas">★★★★★</span>
+                            <span class="menu">⋯</span>
+                        </div>
+                        <h4>Ava H. <span class="verificado">✓</span></h4>
+                        <p>"I'm not just wearing a t-shirt; I'm wearing a piece of design philosophy. The intricate details and thoughtful layout of the design make this shirt a conversation starter."</p>
+                        <span class="fecha">Posted on August 19, 2023</span>
+                    </div>
+                </div>
+
+                <div class="centrar">
+                    <button class="btn-ver-mas">Load More Reviews</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- productos relacionados -->
+    <section class="productos relacionados">
+        <div class="container">
+            <h2 class="section-title">YOU MIGHT ALSO LIKE</h2>
+            
+            <div class="productos-grid">
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/vertical.png" alt="Polo">
+                    </div>
+                    <h3>Polo with Contrast Trims</h3>
+                    <div class="stars">★★★★<span class="empty">☆</span> <span class="num">4.0/5</span></div>
+                    <div class="precio">
+                        $212 <span class="precio-old">$242</span> <span class="desc">-20%</span>
+                    </div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/courage.png" alt="Graphic">
+                    </div>
+                    <h3>Gradient Graphic T-shirt</h3>
+                    <div class="stars">★★★<span class="half">★</span><span class="empty">☆</span> <span class="num">3.5/5</span></div>
+                    <div class="precio">$145</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/Checkered.png" alt="Polo">
+                    </div>
+                    <h3>Polo with Tipping Details</h3>
+                    <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                    <div class="precio">$180</div>
+                </a>
+
+                <a href="product.html" class="producto-card">
+                    <div class="producto-img">
+                        <img src="assets/Sleeve.png" alt="T-shirt">
+                    </div>
+                    <h3>Black Striped T-shirt</h3>
+                    <div class="stars">★★★★★ <span class="num">5.0/5</span></div>
+                    <div class="precio">
+                        $120 <span class="precio-old">$150</span> <span class="desc">-30%</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-wrapper">
+                        <span>✉</span>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button type="submit">Subscribe to Newsletter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CRUD.STORE</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <a href="#"><img src="assets/tw.png" alt="tw"></a>
+                        <a href="#"><img src="assets/fb.png" alt="fb"></a>
+                        <a href="#"><img src="assets/Icon.png" alt="ig"></a>
+                        <a href="#"><img src="assets/logo-github 1.png" alt="gh"></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Features</a>
+                    <a href="#">Works</a>
+                    <a href="#">Career</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>HELP</h4>
+                    <a href="#">Customer Support</a>
+                    <a href="#">Delivery Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>FAQ</h4>
+                    <a href="#">Account</a>
+                    <a href="#">Manage Deliveries</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Payments</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>RESOURCES</h4>
+                    <a href="#">Free eBooks</a>
+                    <a href="#">Development Tutorial</a>
+                    <a href="#">How to - Blog</a>
+                    <a href="#">Youtube Playlist</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Crudzaso.com © 2000-2025, All Rights Reserved</p>
+                <div class="pagos">
+                    <img src="assets/Visa.png" alt="visa">
+                    <img src="assets/Mastercard.png" alt="mc">
+                    <img src="assets/Paypal.png" alt="pp">
+                    <img src="assets/ Pay.png" alt="apple">
+                    <img src="assets/G Pay.png" alt="gpay">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

@@ -1,0 +1,429 @@
+/* estilos de la pagina de producto */
+
+.breadcrumb {
+    padding: 20px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.breadcrumb a {
+    color: #666;
+}
+
+.breadcrumb span {
+    color: #000;
+}
+
+/* seccion principal del producto */
+.producto-detalle {
+    padding: 30px 0 60px;
+}
+
+.producto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* galeria de imagenes */
+.producto-galeria {
+    display: flex;
+    gap: 15px;
+}
+
+.thumbs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.thumb {
+    width: 130px;
+    height: 140px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    background: #f5f5f5;
+}
+
+.thumb.active {
+    border-color: #000;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-principal {
+    flex: 1;
+    background: #f5f5f5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.img-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* info del producto */
+.producto-info h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.rating-producto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.stars-big {
+    color: #ffc633;
+    font-size: 22px;
+}
+
+.precios {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.precio-actual {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.precio-viejo {
+    font-size: 30px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.descuento {
+    background: #ffe0e0;
+    color: #f33;
+    padding: 5px 12px;
+    border-radius: 60px;
+    font-size: 14px;
+}
+
+.descripcion {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+.opcion p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* selector de colores */
+.colores {
+    display: flex;
+    gap: 12px;
+}
+
+.color-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-size: 14px;
+}
+
+.color-btn.active {
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #000;
+}
+
+/* selector de tallas */
+.tallas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.talla-btn {
+    padding: 10px 22px;
+    border-radius: 60px;
+    border: none;
+    background: #f5f5f5;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.talla-btn.active {
+    background: #000;
+    color: #fff;
+}
+
+.talla-btn:hover {
+    background: #e5e5e5;
+}
+
+.talla-btn.active:hover {
+    background: #333;
+}
+
+/* cantidad y agregar */
+.acciones {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.cantidad {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 60px;
+    padding: 0 20px;
+}
+
+.cantidad button {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    padding: 12px;
+}
+
+.cantidad span {
+    min-width: 40px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.btn-agregar {
+    flex: 1;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 60px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-agregar:hover {
+    background: #333;
+}
+
+/* tabs */
+.tabs-section {
+    padding: 40px 0;
+    border-top: 1px solid #eee;
+}
+
+.tabs-header {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    padding: 15px 60px;
+    background: none;
+    border: none;
+    font-size: 15px;
+    color: #666;
+    cursor: pointer;
+    position: relative;
+}
+
+.tab-btn.active {
+    color: #000;
+    font-weight: 500;
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #000;
+}
+
+/* reviews en producto */
+.reviews-producto {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.reviews-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.reviews-top h3 {
+    font-size: 22px;
+}
+
+.reviews-top span {
+    color: #666;
+    font-weight: 400;
+}
+
+.reviews-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.reviews-actions select {
+    padding: 10px 20px;
+    border-radius: 60px;
+    border: none;
+    background: #f5f5f5;
+    font-size: 14px;
+}
+
+.btn-escribir {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 60px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.review-card {
+    border: 1px solid #eee;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.estrellas {
+    color: #ffc633;
+    font-size: 18px;
+}
+
+.estrellas .empty {
+    color: #ccc;
+}
+
+.menu {
+    color: #999;
+    cursor: pointer;
+}
+
+.review-card h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.verificado {
+    color: #0a0;
+    background: #e0ffe0;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 11px;
+}
+
+.review-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.fecha {
+    color: #999;
+    font-size: 13px;
+}
+
+/* productos relacionados */
+.relacionados {
+    padding: 60px 0;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .producto-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .producto-galeria {
+        flex-direction: column-reverse;
+    }
+    
+    .thumbs {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .thumb {
+        width: 80px;
+        height: 90px;
+    }
+    
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tabs-header {
+        flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+        padding: 12px 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .producto-info h1 {
+        font-size: 26px;
+    }
+    
+    .precio-actual, .precio-viejo {
+        font-size: 24px;
+    }
+    
+    .acciones {
+        flex-direction: column;
+    }
+    
+    .cantidad {
+        justify-content: center;
+    }
+    
+    .reviews-top {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}

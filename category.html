@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casual - CRUD.STORE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="category.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- banner -->
+    <div class="barra-promo">
+        <p>Sign up and get 20% off to your first order. <a href="#">Sign Up Now</a></p>
+        <button class="cerrar-btn">×</button>
+    </div>
+
+    <!-- header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">CRUD.STORE</a>
+                
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="category.html">Shop ▼</a></li>
+                        <li><a href="#">On Sale</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Brands</a></li>
+                    </ul>
+                </nav>
+
+                <div class="buscador">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search for products...">
+                </div>
+
+                <div class="header-icons">
+                    <a href="#">🛒</a>
+                    <a href="#">👤</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> › <span>Casual</span>
+        </div>
+    </div>
+
+    <!-- contenido principal -->
+    <section class="categoria">
+        <div class="container">
+            <div class="categoria-layout">
+                
+                <!-- filtros -->
+                <aside class="filtros">
+                    <div class="filtros-header">
+                        <h3>Filters</h3>
+                        <span>☰</span>
+                    </div>
+
+                    <!-- categorias -->
+                    <div class="filtro-grupo">
+                        <div class="filtro-item">T-shirts <span>›</span></div>
+                        <div class="filtro-item">Shorts <span>›</span></div>
+                        <div class="filtro-item">Shirts <span>›</span></div>
+                        <div class="filtro-item">Hoodie <span>›</span></div>
+                        <div class="filtro-item">Jeans <span>›</span></div>
+                    </div>
+
+                    <!-- precio -->
+                    <div class="filtro-grupo">
+                        <div class="filtro-titulo">
+                            <h4>Price</h4>
+                            <span>^</span>
+                        </div>
+                        <div class="rango-precio">
+                            <input type="range" min="50" max="200" value="50" class="slider">
+                            <div class="precio-valores">
+                                <span>$50</span>
+                                <span>$200</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- colores -->
+                    <div class="filtro-grupo">
+                        <div class="filtro-titulo">
+                            <h4>Colors</h4>
+                            <span>^</span>
+                        </div>
+                        <div class="colores-filtro">
+                            <button style="background:#00C12B;"></button>
+                            <button style="background:#F50606;"></button>
+                            <button style="background:#F5DD06;"></button>
+                            <button style="background:#F57906;"></button>
+                            <button style="background:#06CAF5;"></button>
+                            <button class="active" style="background:#063AF5;">✓</button>
+                            <button style="background:#7D06F5;"></button>
+                            <button style="background:#F506A4;"></button>
+                            <button style="background:#fff; border:1px solid #ddd;"></button>
+                            <button style="background:#000;"></button>
+                        </div>
+                    </div>
+
+                    <!-- tallas -->
+                    <div class="filtro-grupo">
+                        <div class="filtro-titulo">
+                            <h4>Size</h4>
+                            <span>^</span>
+                        </div>
+                        <div class="tallas-filtro">
+                            <button>XX-Small</button>
+                            <button>X-Small</button>
+                            <button>Small</button>
+                            <button>Medium</button>
+                            <button class="active">Large</button>
+                            <button>X-Large</button>
+                            <button>XX-Large</button>
+                            <button>3X-Large</button>
+                            <button>4X-Large</button>
+                        </div>
+                    </div>
+
+                    <!-- estilo -->
+                    <div class="filtro-grupo">
+                        <div class="filtro-titulo">
+                            <h4>Dress Style</h4>
+                            <span>^</span>
+                        </div>
+                        <div class="filtro-item">Casual <span>›</span></div>
+                        <div class="filtro-item">Formal <span>›</span></div>
+                        <div class="filtro-item">Party <span>›</span></div>
+                        <div class="filtro-item">Gym <span>›</span></div>
+                    </div>
+
+                    <button class="btn-aplicar">Apply Filter</button>
+                </aside>
+
+                <!-- productos -->
+                <div class="productos-area">
+                    <div class="productos-header">
+                        <h1>Casual</h1>
+                        <div class="ordenar">
+                            <span>Showing 1-10 of 100 Products</span>
+                            <span>Sort by: </span>
+                            <select>
+                                <option>Most Popular</option>
+                                <option>Newest</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="productos-grid-3">
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/courage.png" alt="">
+                            </div>
+                            <h3>Gradient Graphic T-shirt</h3>
+                            <div class="stars">★★★<span class="half">★</span><span class="empty">☆</span> <span class="num">3.5/5</span></div>
+                            <div class="precio">$145</div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/Checkered.png" alt="">
+                            </div>
+                            <h3>Polo with Tipping Details</h3>
+                            <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                            <div class="precio">$180</div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/Sleeve.png" alt="">
+                            </div>
+                            <h3>Black Striped T-shirt</h3>
+                            <div class="stars">★★★★★ <span class="num">5.0/5</span></div>
+                            <div class="precio">$120 <span class="precio-old">$150</span> <span class="desc">-30%</span></div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/Skinny.png" alt="">
+                            </div>
+                            <h3>Skinny Fit Jeans</h3>
+                            <div class="stars">★★★<span class="half">★</span><span class="empty">☆</span> <span class="num">3.5/5</span></div>
+                            <div class="precio">$240 <span class="precio-old">$260</span> <span class="desc">-20%</span></div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/Checkered.png" alt="">
+                            </div>
+                            <h3>Checkered Shirt</h3>
+                            <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                            <div class="precio">$180</div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/Sleeve.png" alt="">
+                            </div>
+                            <h3>Sleeve Striped T-shirt</h3>
+                            <div class="stars">★★★★<span class="half">★</span> <span class="num">4.5/5</span></div>
+                            <div class="precio">$130 <span class="precio-old">$160</span> <span class="desc">-30%</span></div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/vertical.png" alt="">
+                            </div>
+                            <h3>Vertical Striped Shirt</h3>
+                            <div class="stars">★★★★★ <span class="num">5.0/5</span></div>
+                            <div class="precio">$212 <span class="precio-old">$232</span> <span class="desc">-20%</span></div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/courage.png" alt="">
+                            </div>
+                            <h3>Courage Graphic T-shirt</h3>
+                            <div class="stars">★★★★<span class="empty">☆</span> <span class="num">4.0/5</span></div>
+                            <div class="precio">$145</div>
+                        </a>
+
+                        <a href="product.html" class="producto-card">
+                            <div class="producto-img">
+                                <img src="assets/loose.png" alt="">
+                            </div>
+                            <h3>Loose Fit Bermuda Shorts</h3>
+                            <div class="stars">★★★<span class="empty">☆☆</span> <span class="num">3.0/5</span></div>
+                            <div class="precio">$80</div>
+                        </a>
+                    </div>
+
+                    <!-- paginacion -->
+                    <div class="paginacion">
+                        <button class="pag-btn">← Previous</button>
+                        <div class="pag-numeros">
+                            <button class="active">1</button>
+                            <button>2</button>
+                            <button>3</button>
+                            <span>...</span>
+                            <button>8</button>
+                            <button>9</button>
+                            <button>10</button>
+                        </div>
+                        <button class="pag-btn">Next →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-wrapper">
+                        <span>✉</span>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button type="submit">Subscribe to Newsletter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CRUD.STORE</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <a href="#"><img src="assets/tw.png" alt="tw"></a>
+                        <a href="#"><img src="assets/fb.png" alt="fb"></a>
+                        <a href="#"><img src="assets/Icon.png" alt="ig"></a>
+                        <a href="#"><img src="assets/logo-github 1.png" alt="gh"></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>COMPANY</h4>
+                    <a href="#">About</a>
+                    <a href="#">Features</a>
+                    <a href="#">Works</a>
+                    <a href="#">Career</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>HELP</h4>
+                    <a href="#">Customer Support</a>
+                    <a href="#">Delivery Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>FAQ</h4>
+                    <a href="#">Account</a>
+                    <a href="#">Manage Deliveries</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Payments</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>RESOURCES</h4>
+                    <a href="#">Free eBooks</a>
+                    <a href="#">Development Tutorial</a>
+                    <a href="#">How to - Blog</a>
+                    <a href="#">Youtube Playlist</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Crudzaso.com © 2000-2025, All Rights Reserved</p>
+                <div class="pagos">
+                    <img src="assets/Visa.png" alt="visa">
+                    <img src="assets/Mastercard.png" alt="mc">
+                    <img src="assets/Paypal.png" alt="pp">
+                    <img src="assets/ Pay.png" alt="apple">
+                    <img src="assets/G Pay.png" alt="gpay">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+</body>
+</html>
